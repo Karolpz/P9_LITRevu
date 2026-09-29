@@ -15,6 +15,7 @@ services:
 
   web:
     build: .
+    command: sleep infinity
     volumes:
       - .:/app
       - /app/.venv

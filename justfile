@@ -1,5 +1,7 @@
 set shell := ["powershell.exe", "-c"]
 
+run:
+    docker compose exec web uv run manage.py runserver 0.0.0.0:8000
 up:
     docker compose up -d
 
